@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- color: turquesa
 - QWERTY
+- color: turquesa
 - Teclado Universal Wireless BT 3.0
 
 [🛒 Visítala!!!]({{< param buyurl >}})

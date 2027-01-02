@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3 en 1 Cámara Retro 31147 | Juguetes para niños de 8+ años convertible en videocámara vintage o televisor regalo de cumpleaños 261 piezas'
-date: 2026-12-31 09:35:01
+date: 2027-01-01 13:10:33
 image: 'https://m.media-amazon.com/images/I/511WMMPJn5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CFW1CWHW/?tag=tolees-21'
 descuento: '25.01'
-average: '15.687714285714275'
+average: '15.64999999999999'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

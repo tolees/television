@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'TCL 65Q6C 65 Pulgadas QD-Mini LED 4K HDR10+ Smart TV Google TV | 1.000 nits 242 Zonas de atenuación HDR10+ Dolby Vision IQ/Atmos 144Hz Motion Clarity Pro Onkyo 2.1 Apple AirPlay 2'
-date: 2026-12-21 22:43:16
+date: 2027-01-01 11:56:06
 image: 'https://m.media-amazon.com/images/I/51gsRMMVmdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DXQ27X44/?tag=tolees-21'
 descuento: '29.45'
-average: '609.15084745762738'
+average: '608.81803278688551'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
